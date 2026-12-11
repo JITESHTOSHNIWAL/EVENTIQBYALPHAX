@@ -1,0 +1,233 @@
+/* Basic reset and student-friendly styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #1d4ed8;
+  color: white;
+  padding: 15px 20px;
+}
+
+.nav-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #facc15;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.nav-links a {
+  color: #e0e7ff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Main Container */
+main {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 20px;
+  min-height: 75vh;
+}
+
+.page-title {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 10px;
+}
+
+.page-title h1 {
+  color: #1d4ed8;
+  font-size: 28px;
+}
+
+.page-title p {
+  color: #555555;
+  margin-top: 4px;
+}
+
+/* Cards & Boxes */
+.box {
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #f97316;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #ea580c;
+}
+
+.btn:disabled {
+  background-color: #94a3b8;
+  cursor: default;
+}
+
+/* Simple 2-Column Layout */
+.two-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.col {
+  flex: 1;
+  min-width: 280px;
+}
+
+/* Forms */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Footer */
+footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* Polls and Q&A specific styles */
+#pollForm label {
+  font-weight: normal;
+  background-color: #f8fafc;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.poll-msg {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #166534;
+}
+
+.results-box {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #eff6ff;
+  border: 1px solid #93c5fd;
+  border-radius: 5px;
+}
+
+.results-box p {
+  margin-top: 6px;
+}
+
+.q-list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.q-list li {
+  margin-bottom: 8px;
+  padding: 8px;
+  background-color: #f8fafc;
+  border-left: 3px solid #f97316;
+}
+
+.organiser-panel {
+  margin-top: 14px;
+  padding: 14px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.organiser-note {
+  font-size: 13px;
+  font-weight: bold;
+  color: #1d4ed8;
+  margin-bottom: 6px;
+}
+
+.poll-card {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.poll-card label {
+  font-weight: normal;
+  background-color: #f8fafc;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  cursor: pointer;
+}

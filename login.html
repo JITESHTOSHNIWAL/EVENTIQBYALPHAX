@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in or Sign up | EventIQ</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html" class="active">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="auth-wrapper">
+
+      <div class="box auth-box" id="loggedInBox" style="display: none;">
+        <h2>You are Logged In</h2>
+        <p class="sub-text" id="loggedInInfo"></p>
+        <a class="btn full-btn" id="goDashboardLink" href="dashboard.html" style="text-align: center;">Go to Dashboard</a>
+        <button class="btn full-btn btn-gray" id="logoutBtn" type="button">Log out / Switch Account</button>
+      </div>
+
+      <div class="box auth-box" id="loginBox">
+        <h2>Log in to EventIQ</h2>
+        <p class="sub-text">Welcome back! Enter your details to continue.</p>
+
+        <form id="loginForm">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" placeholder="student@college.edu" required>
+
+          <label for="loginPass">Password</label>
+          <input id="loginPass" type="password" placeholder="Enter password" required>
+
+          <button class="btn full-btn" type="submit">Log in</button>
+        </form>
+
+        <p id="loginMsg" class="auth-msg"></p>
+
+        <p class="switch-text">
+          Don't have an account? <a href="#" id="showSignupLink">Sign up</a>
+        </p>
+      </div>
+
+      <div class="box auth-box" id="signupBox" style="display: none;">
+        <h2>Create an Account</h2>
+        <p class="sub-text">Join EventIQ to book college fests and workshops.</p>
+
+        <form id="signupForm">
+          <label for="signupName">Full Name</label>
+          <input id="signupName" type="text" placeholder="Your full name" required>
+
+          <label for="signupEmail">Email</label>
+          <input id="signupEmail" type="email" placeholder="student@college.edu" required>
+
+          <label for="signupPass">Password</label>
+          <input id="signupPass" type="password" minlength="6" placeholder="Minimum 6 characters" required>
+
+          <label for="signupRole">I am a</label>
+          <select id="signupRole">
+            <option value="Student / Attendee">Student / Attendee</option>
+            <option value="Event Organiser">Event Organiser</option>
+          </select>
+
+          <button class="btn full-btn" type="submit">Sign up</button>
+        </form>
+
+        <p id="signupMsg" class="auth-msg"></p>
+
+        <p class="switch-text">
+          Already have an account? <a href="#" id="showLoginLink">Log in</a>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="login.js"></script>
+</body>
+</html>

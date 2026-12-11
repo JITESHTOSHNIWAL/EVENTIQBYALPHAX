@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organiser Dashboard | EventIQ</title>
+  <link rel="stylesheet" href="organiser.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html" class="active">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>Organiser Dashboard</h1>
+      <p id="organiserSubtitle">Manage events, gate check-ins, and student registrations.</p>
+    </div>
+
+    <div id="accessDeniedBox" class="box access-box" style="display: none;">
+      <h2>Organiser Access Required</h2>
+      <p>Only logged-in Event Organisers can create events, view registration data, or check in attendees.</p>
+      <a class="btn" href="login.html">Log in as Organiser</a>
+    </div>
+
+    <div id="organiserContent" style="display: none;">
+      <div class="box organiser-tools">
+        <div>
+          <strong>Organiser Controls</strong>
+          <p class="tool-sub">Special actions available only to event organisers.</p>
+        </div>
+        <div class="tool-buttons">
+          <a class="btn" href="create-event.html">+ Create Event</a>
+          <a class="btn btn-blue" href="checkin.html">Gate Check-in</a>
+          <button class="btn btn-gray" id="logoutBtn" type="button">Log out</button>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="box stat-card">
+          <h3 id="eventsLiveCount">3</h3>
+          <p>Events Live</p>
+        </div>
+        <div class="box stat-card">
+          <h3 id="regTotalCount">3</h3>
+          <p>Registrations</p>
+        </div>
+        <div class="box stat-card">
+          <h3 id="checkedPercent">33%</h3>
+          <p>Checked In</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Student Registrations</h2>
+        <input type="search" id="studentSearch" placeholder="Search booking ID, student name, or event...">
+
+        <table id="regTable">
+          <thead>
+            <tr>
+              <th>Booking ID</th>
+              <th>Student Name</th>
+              <th>Event</th>
+              <th>Ticket</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="regTableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="two-columns">
+        <div class="box col">
+          <h2>Set Event Time &amp; Duration</h2>
+          <form id="timeForm">
+            <label for="timeEventSelect">Select Event</label>
+            <select id="timeEventSelect"></select>
+
+            <label for="eventTimeRangeInput">Time Section (e.g. 6:00 PM to 7:30 PM)</label>
+            <input id="eventTimeRangeInput" type="text" placeholder="e.g. 6:00 PM to 7:30 PM" required>
+
+            <label for="eventDurationInput">Session Duration (in Hours)</label>
+            <input id="eventDurationInput" type="number" step="0.5" min="0.5" placeholder="e.g. 1.5" required>
+
+            <button class="btn" type="submit">Save Event Time</button>
+          </form>
+          <p id="timeMsg" class="org-msg"></p>
+        </div>
+
+        <div class="box col">
+          <h2>Add Speaker &amp; Description</h2>
+          <form id="orgSpeakerForm">
+            <label for="orgSpeakerEventSelect">Select Event</label>
+            <select id="orgSpeakerEventSelect"></select>
+
+            <label for="orgSpeakerName">Speaker Name</label>
+            <input id="orgSpeakerName" type="text" placeholder="Enter speaker name" required>
+
+            <label for="orgSpeakerRole">Role</label>
+            <input id="orgSpeakerRole" type="text" placeholder="e.g. Guest Performer" required>
+
+            <div class="two-columns">
+              <div class="col">
+                <label for="orgSpeakerStart">Start Time</label>
+                <input id="orgSpeakerStart" type="text" placeholder="e.g. 6:00 PM" required>
+              </div>
+              <div class="col">
+                <label for="orgSpeakerEnd">End Time</label>
+                <input id="orgSpeakerEnd" type="text" placeholder="e.g. 7:30 PM" required>
+              </div>
+            </div>
+
+            <label for="orgSpeakerBio">Speaker Description</label>
+            <textarea id="orgSpeakerBio" rows="2" placeholder="e.g. Leads the outdoor amphitheatre finale." required></textarea>
+
+            <button class="btn" type="submit">+ Add Speaker</button>
+          </form>
+          <p id="orgSpeakerMsg" class="org-msg"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="organiser.js"></script>
+</body>
+</html>

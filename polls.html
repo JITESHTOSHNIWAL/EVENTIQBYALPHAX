@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Polls and Q&amp;A | EventIQ</title>
+  <link rel="stylesheet" href="polls.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html" class="active">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>Live Polls and Q&amp;A</h1>
+      <p>Vote in the live session poll or post a question for the speaker.</p>
+    </div>
+
+    <div class="two-columns">
+      <div class="box col">
+        <h2 id="pollHeading">Today's Poll</h2>
+
+        <!-- Organiser poll creation panel -->
+        <div id="organiserPollPanel" class="organiser-panel" style="display: none;">
+          <p class="organiser-note">Add a new poll below. Previous polls and their results are kept.</p>
+          <form id="createPollForm">
+            <label for="newPollQuestion">Poll Question</label>
+            <input id="newPollQuestion" type="text" placeholder="e.g. Which workshop should we run next?" required>
+
+            <label for="newOpt0">Option 1</label>
+            <input id="newOpt0" type="text" placeholder="Option 1" required>
+
+            <label for="newOpt1">Option 2</label>
+            <input id="newOpt1" type="text" placeholder="Option 2" required>
+
+            <label for="newOpt2">Option 3</label>
+            <input id="newOpt2" type="text" placeholder="Option 3" required>
+
+            <button class="btn" type="submit">+ Add New Poll</button>
+          </form>
+          <p id="organiserPollMsg" class="poll-msg"></p>
+        </div>
+
+        <!-- Polls container (Student voting + Live results + Previous polls) -->
+        <div id="pollsContainer"></div>
+      </div>
+
+      <div class="box col">
+        <h2 id="qaHeading">Ask the Speaker</h2>
+        <form id="qaForm">
+          <label for="questionInput">Your Question</label>
+          <textarea id="questionInput" rows="3" placeholder="Type your question here..." required></textarea>
+          <button class="btn" type="submit">Post Question</button>
+        </form>
+
+        <h3 style="margin-top: 20px;">Recent Questions</h3>
+        <ul id="questionList" class="q-list"></ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="polls.js"></script>
+</body>
+</html>

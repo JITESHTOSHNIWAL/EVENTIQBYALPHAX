@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Ticket | EventIQ</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html" class="active">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>Book Your Ticket</h1>
+      <p id="eventSubtitle">CodeClash 24h - 20 Dec, Computer Lab 2</p>
+    </div>
+
+    <div id="organiserNotice" class="box notice-box" style="display: none;">
+      <h2>Organiser Account Detected</h2>
+      <p>You are an organiser and don't need a ticket.</p>
+      <a class="btn" href="organiser.html">Go to Organiser Dashboard</a>
+    </div>
+
+    <div class="two-columns" id="bookingWrapper">
+      <form class="box col" id="bookingForm">
+        <label for="eventSelect" style="margin-top: 0;">Choose Event</label>
+        <select id="eventSelect"></select>
+
+        <h3 style="margin-top: 16px;">Select Ticket Type</h3>
+        <div class="radio-group">
+          <label><input type="radio" name="ticket" value="100" data-name="Student Ticket" checked> Student - Rs. 100</label>
+          <label><input type="radio" name="ticket" value="250" data-name="General Ticket"> General - Rs. 250</label>
+          <label><input type="radio" name="ticket" value="350" data-name="Team of 4"> Team of 4 - Rs. 350</label>
+        </div>
+
+        <label for="qty">Quantity (Max 5)</label>
+        <input id="qty" type="number" min="1" max="5" value="1">
+
+        <label for="fullName">Full Name</label>
+        <input id="fullName" type="text" placeholder="Enter your name" required>
+
+        <label for="email">College Email</label>
+        <input id="email" type="email" placeholder="you@college.edu" required>
+
+        <button class="btn" type="submit">Confirm Booking</button>
+      </form>
+
+      <div class="box col summary-box">
+        <h2>Order Summary</h2>
+        <p id="summaryEvent" style="font-weight: bold; color: #1d4ed8;">CodeClash 24h</p>
+        <p id="summaryText">1 x Student Ticket</p>
+        <hr>
+        <p class="total-price">Total: Rs. <span id="totalPrice">100</span></p>
+        <p class="note">Pay at the registration desk or via UPI on arrival.</p>
+        <div id="confirmMessage" class="success-msg" style="display: none;">
+          <p id="confirmText"></p>
+          <a class="btn" id="viewPassLink" href="dashboard.html">Go to My Tickets</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="booking.js"></script>
+</body>
+</html>

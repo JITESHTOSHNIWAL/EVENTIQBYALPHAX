@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Sponsors | EventIQ</title>
+  <link rel="stylesheet" href="sponsors.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html" class="active">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>Our Sponsors</h1>
+      <p>Thank you to the companies and clubs supporting our college events.</p>
+    </div>
+
+    <div id="organiserSponsorBox" class="box organiser-panel" style="display: none;">
+      <h2>Manage Sponsors (Organiser)</h2>
+      <p class="organiser-note">Add new Gold or Silver sponsors, or remove existing ones below.</p>
+      <form id="addSponsorForm" class="sponsor-form">
+        <div class="form-row">
+          <div class="form-col">
+            <label for="sponsorNameInput">Sponsor Name</label>
+            <input id="sponsorNameInput" type="text" placeholder="e.g. CloudNova India" required>
+          </div>
+          <div class="form-col">
+            <label for="sponsorTierInput">Tier</label>
+            <select id="sponsorTierInput">
+              <option value="Gold">Gold Sponsor</option>
+              <option value="Silver">Silver Sponsor</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn" type="submit">+ Add Sponsor</button>
+      </form>
+      <p id="sponsorMsg" class="sponsor-msg"></p>
+    </div>
+
+    <div class="box">
+      <h2 class="gold-title">Gold Sponsors</h2>
+      <div class="sponsor-row" id="goldSponsorsRow"></div>
+    </div>
+
+    <div class="box">
+      <h2 class="silver-title">Silver Sponsors</h2>
+      <div class="sponsor-row" id="silverSponsorsRow"></div>
+    </div>
+
+    <div class="box" id="sponsorInquiryBox">
+      <h2>Want to Sponsor Us?</h2>
+      <p>Click below to view our student sponsorship brochure info.</p>
+      <button class="btn" id="sponsorContactBtn" type="button">Contact Sponsorship Team</button>
+      <p id="contactInfo" class="contact-info">
+        Email us at: sponsors@eventiq-college.edu or call +91 98765 43210
+      </p>
+    </div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="sponsors.js"></script>
+</body>
+</html>

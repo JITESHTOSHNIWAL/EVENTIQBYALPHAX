@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tickets | EventIQ</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html" class="active">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>My Tickets</h1>
+      <p id="welcomeUser">Your upcoming passes and past attended events.</p>
+      <button class="btn logout-btn" id="logoutBtn" type="button" style="display: none;">Log out</button>
+    </div>
+
+    <h2>Upcoming Events</h2>
+    <div id="noTicketsBox" class="box empty-box" style="display: none;">
+      <p id="noTicketsMsg">No tickets found for your account.</p>
+      <a class="btn" id="noTicketsAction" href="booking.html">Book a Ticket</a>
+    </div>
+    <div class="two-columns" id="ticketsContainer" style="margin-top: 15px;"></div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="dashboard.js"></script>
+</body>
+</html>

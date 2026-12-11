@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Check-in | EventIQ</title>
+  <link rel="stylesheet" href="checkin.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>QR Pass &amp; Gate Check-in</h1>
+      <p>Attendees show their pass at the gate. Only Event Organisers can verify entries.</p>
+    </div>
+
+    <div class="two-columns">
+      <div class="box col pass-card" id="attendeePassCard" style="display: none;">
+        <h2>Attendee Pass</h2>
+        <p><strong id="passEvent">CodeClash 24h</strong></p>
+        <p id="passHolder" class="holder-text">Holder: Sanjana</p>
+        <div class="qr-box">
+          <span>[ QR PASS ]</span>
+          <small id="qrCodeLabel">EIQ-0042</small>
+        </div>
+        <p>Booking ID: <strong id="passIdText">EIQ-0042</strong></p>
+        <p>Status: <span id="passStatus" class="badge-pending">Not Checked In</span></p>
+      </div>
+
+      <div class="box col">
+        <h2>Staff Gate Check-in</h2>
+
+        <div id="staffLockedBox" class="locked-box" style="display: none;">
+          <p><strong>Organiser Access Required:</strong> Students can view their QR pass on the left, but only logged-in Event Organisers can mark attendees checked in.</p>
+          <a class="btn" href="login.html">Log in as Organiser</a>
+        </div>
+
+        <div id="staffVerifyBox" style="display: none;">
+          <p>Enter the attendee's Booking ID below to mark them present:</p>
+          <label for="bookingIdInput">Booking ID</label>
+          <input type="text" id="bookingIdInput" placeholder="e.g. EIQ-0042 or EIQ-0089">
+          <button class="btn" id="verifyBtn" type="button">Verify &amp; Check In</button>
+          <p id="scanResult" class="scan-msg"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="checkin.js"></script>
+</body>
+</html>

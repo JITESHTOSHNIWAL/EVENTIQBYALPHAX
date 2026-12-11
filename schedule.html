@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speakers and Schedule | EventIQ</title>
+  <link rel="stylesheet" href="schedule.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a class="logo" href="index.html">Event<span>IQ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Events</a></li>
+        <li><a href="booking.html">Book</a></li>
+        <li><a href="schedule.html" class="active">Schedule</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="polls.html">Polls &amp; Q&amp;A</a></li>
+        <li><a href="dashboard.html">My Tickets</a></li>
+        <li><a href="organiser.html">Organiser</a></li>
+        <li><a href="login.html">Log in</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>Speakers and Schedule</h1>
+      <p id="scheduleSubtitle">View event timings and speaker schedules for all upcoming events.</p>
+    </div>
+
+    <div id="organiserScheduleBox" class="box organiser-panel" style="display: none;">
+      <h3>Add Speaker Details (Organiser)</h3>
+      <form id="addSpeakerForm">
+        <label for="speakerEventSelect">Select Event</label>
+        <select id="speakerEventSelect"></select>
+
+        <div class="two-columns">
+          <div class="col">
+            <label for="spNameInput">Speaker Name</label>
+            <input id="spNameInput" type="text" placeholder="Enter speaker name" required>
+          </div>
+          <div class="col">
+            <label for="spRoleInput">Role / Title</label>
+            <input id="spRoleInput" type="text" placeholder="e.g. Guest Performer" required>
+          </div>
+        </div>
+
+        <div class="two-columns">
+          <div class="col">
+            <label for="spStartInput">Start Time</label>
+            <input id="spStartInput" type="text" placeholder="e.g. 09:00 PM" required>
+          </div>
+          <div class="col">
+            <label for="spEndInput">End Time</label>
+            <input id="spEndInput" type="text" placeholder="e.g. 10:30 PM" required>
+          </div>
+        </div>
+
+        <label for="spBioInput">Speaker Description</label>
+        <textarea id="spBioInput" rows="2" placeholder="e.g. Leads the outdoor amphitheatre finale from 9:00 PM." required></textarea>
+
+        <button class="btn" type="submit">+ Add Speaker</button>
+      </form>
+      <p id="speakerMsg" class="slot-msg"></p>
+    </div>
+
+    <div class="box filter-bar">
+      <label for="eventSelect" style="margin-top: 0;">Filter Event</label>
+      <select id="eventSelect">
+        <option value="All">All Upcoming Events</option>
+      </select>
+    </div>
+
+    <div id="allSchedulesContainer"></div>
+  </main>
+
+  <footer>EventIQ - College Event Portal</footer>
+  <script src="schedule.js"></script>
+</body>
+</html>

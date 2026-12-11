@@ -1,0 +1,209 @@
+/* Basic reset and student-friendly styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: #1d4ed8;
+  color: white;
+  padding: 15px 20px;
+}
+
+.nav-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #facc15;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.nav-links a {
+  color: #e0e7ff;
+  text-decoration: none;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Main Container */
+main {
+  max-width: 1000px;
+  margin: 25px auto;
+  padding: 0 20px;
+  min-height: 75vh;
+}
+
+.page-title {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 10px;
+}
+
+.page-title h1 {
+  color: #1d4ed8;
+  font-size: 28px;
+}
+
+.page-title p {
+  color: #555555;
+  margin-top: 4px;
+}
+
+/* Cards & Boxes */
+.box {
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background-color: #f97316;
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:hover:not(:disabled) {
+  background-color: #ea580c;
+}
+
+/* Simple 2-Column Layout */
+.two-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.col {
+  flex: 1 1 280px;
+  max-width: 470px;
+}
+
+/* Footer */
+footer {
+  background-color: #1e293b;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* My Tickets page specific styles */
+.tag {
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.status-booked {
+  background-color: #fef08a;
+  color: #854d0e;
+}
+
+.status-checked {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.meta {
+  color: #64748b;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.cancel-btn {
+  background-color: #ef4444;
+  margin-left: 8px;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background-color: #dc2626;
+}
+
+.cancel-btn:disabled {
+  background-color: #94a3b8;
+  cursor: default;
+}
+
+.logout-btn {
+  background-color: #64748b;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.logout-btn:hover {
+  background-color: #475569;
+}
+
+.empty-box {
+  margin-top: 15px;
+  text-align: center;
+  padding: 25px;
+  color: #475569;
+}
