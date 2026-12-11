@@ -1,4 +1,4 @@
-/* Basic reset and student-friendly styling */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,7 +12,7 @@ body {
   line-height: 1.6;
 }
 
-/* Navigation Bar */
+
 .navbar {
   background-color: #1d4ed8;
   color: white;
@@ -62,7 +62,7 @@ body {
   font-weight: bold;
 }
 
-/* Main Container */
+
 main {
   max-width: 1000px;
   margin: 25px auto;
@@ -86,7 +86,7 @@ main {
   margin-top: 4px;
 }
 
-/* Cards & Boxes */
+
 .box {
   background-color: white;
   border: 1px solid #d1d5db;
@@ -115,7 +115,7 @@ main {
   background-color: #ea580c;
 }
 
-/* Footer */
+
 footer {
   background-color: #1e293b;
   color: #cbd5e1;
@@ -125,7 +125,7 @@ footer {
   font-size: 14px;
 }
 
-/* Sponsors page specific styles */
+
 .gold-title {
   color: #b45309;
 }

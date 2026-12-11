@@ -1,4 +1,4 @@
-/* Basic reset and student-friendly styling */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,7 +12,7 @@ body {
   line-height: 1.6;
 }
 
-/* Navigation Bar */
+
 .navbar {
   background-color: #1d4ed8;
   color: white;
@@ -62,7 +62,7 @@ body {
   font-weight: bold;
 }
 
-/* Main Container */
+
 main {
   max-width: 1000px;
   margin: 25px auto;
@@ -86,7 +86,7 @@ main {
   margin-top: 4px;
 }
 
-/* Cards & Boxes */
+
 .box {
   background-color: white;
   border: 1px solid #d1d5db;
@@ -96,7 +96,7 @@ main {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
 }
 
-/* Buttons */
+
 .btn {
   display: inline-block;
   background-color: #f97316;
@@ -120,7 +120,7 @@ main {
   cursor: default;
 }
 
-/* Simple 2-Column Layout */
+
 .two-columns {
   display: flex;
   flex-wrap: wrap;
@@ -132,7 +132,7 @@ main {
   min-width: 280px;
 }
 
-/* Forms */
+
 label {
   display: block;
   margin-top: 12px;
@@ -150,7 +150,7 @@ textarea {
   font-size: 14px;
 }
 
-/* Footer */
+
 footer {
   background-color: #1e293b;
   color: #cbd5e1;
@@ -160,7 +160,7 @@ footer {
   font-size: 14px;
 }
 
-/* Polls and Q&A specific styles */
+
 #pollForm label {
   font-weight: normal;
   background-color: #f8fafc;

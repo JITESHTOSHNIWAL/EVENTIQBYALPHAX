@@ -1,4 +1,4 @@
-/* Basic reset and student-friendly styling */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -12,7 +12,7 @@ body {
   line-height: 1.6;
 }
 
-/* Navigation Bar */
+
 .navbar {
   background-color: #1d4ed8;
   color: white;
@@ -62,7 +62,7 @@ body {
   font-weight: bold;
 }
 
-/* Main Container */
+
 main {
   max-width: 1000px;
   margin: 25px auto;
@@ -115,7 +115,7 @@ main {
   background-color: #ea580c;
 }
 
-/* Simple 2-Column Layout */
+
 .two-columns {
   display: flex;
   flex-wrap: wrap;
@@ -127,7 +127,7 @@ main {
   min-width: 260px;
 }
 
-/* Footer */
+
 footer {
   background-color: #1e293b;
   color: #cbd5e1;
@@ -137,7 +137,7 @@ footer {
   font-size: 14px;
 }
 
-/* Schedule page specific styles */
+
 .role {
   color: #f97316;
   font-weight: bold;
